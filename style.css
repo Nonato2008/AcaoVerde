@@ -1,0 +1,90 @@
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+     font-family: 'Arial', sans-serif;
+ }
+
+ body {
+     background-color: #231a1a;
+     color: #333;
+     line-height: 1.6;
+ }
+
+ .titulo {
+     background-color: #148b4b;
+     color: white;
+     text-align: center;
+     padding: 30px 20px;
+     margin-bottom: 25px;
+ }
+
+ .footer {
+     background-color: #3E2723;
+     color: white;
+     text-align: center;
+     padding: 25px;
+     margin-top: 40px;
+     font-size: 16px;
+ }
+
+ .footer-contato {
+     margin-top: 15px;
+ }
+
+ @media (max-width: 768px) {
+     .titulo h1 {
+         font-size: 28px;
+     }
+ }
+
+ p {
+     margin-bottom: 15px;
+     font-size: 17px;
+ }
+
+ .sobre {
+     border-left: 4px solid #15b95c;
+     background-color: #796561;
+     color: black;
+ }
+
+ #menu-lateral {
+     position: fixed;
+     left: 0;
+     top: 0;
+     width: 250px;
+     height: 100%;
+     background: #388e3c;
+     color: white;
+     padding: 20px;
+ }
+
+ #menu-lateral h2 {
+     margin-top: 0;
+     margin-bottom: 25px;
+ }
+
+ #menu-lateral ul {
+     list-style: none;
+     padding: 0;
+ }
+
+ #menu-lateral ul li {
+     margin: 15px 0;
+ }
+
+ #menu-lateral ul li a {
+     color: white;
+     text-decoration: none;
+     font-size: 18px;
+ }
+
+ #menu-lateral ul li a:hover {
+     text-decoration: underline;
+ }
+
+.tudo {
+    margin-left: 230px; /* mesma largura do menu lateral */
+    padding: 20px;      /* opcional, só para dar espaçamento */
+}
